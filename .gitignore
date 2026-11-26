@@ -1,0 +1,43 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.secret
+
+# Binaries, installers, and archives
+*.exe
+*.msi
+*.zip
+*.7z
+*.rar
+*.tar.gz
+*.asar
+*.jsc
+
+# Dependencies and build outputs
+node_modules/
+dist/
+build/
+release/
+out/
+__pycache__/
+.venv/
+venv/
+
+# Databases and logs
+*.sqlite
+*.sqlite3
+*.db
+*.log
+npm-debug.log*
